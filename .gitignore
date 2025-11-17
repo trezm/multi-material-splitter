@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# 3MF temporary extraction
+3D/
+_rels/
+Metadata/
+Auxiliaries/
+[Content_Types].xml
+
+# Generated/output files
+*.3mf
+!Chess+board+ver+2.3mf
+chess_test/
+chess_test_fixed.3mf
+
+# Screenshots
+*.png
+*.jpg
+*.jpeg
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
